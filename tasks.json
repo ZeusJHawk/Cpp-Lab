@@ -1,0 +1,70 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "井字棋：编译项目",
+            "type": "process",
+            "command": "g++.exe",
+            "args": [
+                "@build.rsp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "井字棋：运行",
+            "type": "process",
+            "command": "${workspaceFolder}/Yizhi.exe",
+            "dependsOn": "井字棋：编译项目",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": {
+                "reveal": "always",
+                "focus": true,
+                "clear": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "井字棋：编译测试",
+            "type": "process",
+            "command": "g++.exe",
+            "args": [
+                "@test.rsp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "井字棋：运行全部测试",
+            "type": "process",
+            "command": "${workspaceFolder}/tests/test_main.exe",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "dependsOn": "井字棋：编译测试",
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "clear": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "files.encoding": "utf8",
+    "C_Cpp.default.cppStandard": "c++11",
+    "C_Cpp.default.compilerPath": "g++.exe",
+    "code-runner.runInTerminal": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.ignoreSelection": true,
+    "code-runner.executorMap": {
+        "cpp": "cmd.exe /d /c \"$workspaceRoot\\run.cmd\""
+    },
+    "files.exclude": {
+        "work": true,
+        "tests/test_main.exe": true
+    }
+}

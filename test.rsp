@@ -1,0 +1,4 @@
+-std=c++11 -O2 -Wall -Wextra -Wpedantic -static -I.
+tests/test_main.cpp tests/test_studio.cpp Board.cpp AI.cpp History.cpp
+model/Rules.cpp model/Session.cpp model/Library.cpp
+-o tests/test_main.exe

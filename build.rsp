@@ -1,0 +1,5 @@
+-std=c++11 -Wall -Wextra -Wpedantic -g -O1 -I. -static
+main.cpp Board.cpp AI.cpp History.cpp
+model/Rules.cpp model/Session.cpp model/Library.cpp
+menu/Input.cpp menu/Play.cpp menu/Practice.cpp menu/Records.cpp menu/Players.cpp menu/Review.cpp
+-o Yizhi.exe
